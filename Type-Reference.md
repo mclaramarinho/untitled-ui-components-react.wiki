@@ -51,6 +51,11 @@ interface ImageBaseType{
 '2XL' | 'XL' | 'LG' | 'MD' | 'SM' | 'XS'
 
 
+# UntitledTextFontSizes
+
+'XL' | 'LG' | 'MD' | 'SM' | 'XS'
+
+
 # UntitledColorShades 
 
 ### Gray Colors
