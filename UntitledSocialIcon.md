@@ -1,4 +1,4 @@
-Integration icon component
+Social network icon component
 
 ## Props
 
