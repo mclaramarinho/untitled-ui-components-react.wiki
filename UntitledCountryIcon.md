@@ -5,7 +5,7 @@ Country icon component
 | prop | type | description | default value |
 |------|------|-------------|---------------|
 | country | string | The country abbreviation (See country options section below). | - |
-| size | Object / undefined | The icon size values for width and/or height | - |
+| size | ImageSizeType / undefined | The icon size values for width and/or height | - |
 | ariaHidden | boolean / undefined | Sets the aria-hidden attribute. | false |
 | altText | string | Sets the aria-label attribute. | Icon <country-name> |
 
