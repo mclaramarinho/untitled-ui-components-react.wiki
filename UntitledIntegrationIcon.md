@@ -11,7 +11,7 @@ Integration icon component
 
 
 ## Component usage
-`<UntitledIntegrationIcon country="BR" altText="BR flag icon" />`
+`<UntitledIntegrationIcon integration="BR" altText="Youtube icon" />`
 
 
 ### Country options:
@@ -260,4 +260,4 @@ Integration icon component
   height: 120
 };`
 
-`<UntitledIntegrationIcon country="youtube" altText="Youtube icon" size={sizeObject} />`
+`<UntitledIntegrationIcon integration="youtube" altText="Youtube icon" size={sizeObject} />`
