@@ -11,7 +11,7 @@ Integration icon component
 
 
 ## Component usage
-`<UntitledCountryIcon country="BR" altText="BR flag icon" />`
+`<UntitledIntegrationIcon country="BR" altText="BR flag icon" />`
 
 
 ### Country options:
