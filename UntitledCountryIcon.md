@@ -1,4 +1,3 @@
-# UntitledCountryIcon
 Country icon component
 
 ## Props
