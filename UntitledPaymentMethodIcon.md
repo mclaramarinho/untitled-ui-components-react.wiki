@@ -8,7 +8,7 @@ Payment method icon component
 | size | [ImageSizeType](https://github.com/mclaramarinho/untitled-ui-components-react/wiki/Type-Reference#imagesizetype) / undefined | The icon size values for width and/or height | - |
 
 ## Component usage
-`<UntitledPaymentMethodIcon country="BR" altText="BR flag icon" />`
+`<UntitledPaymentMethodIcon paymentMethod="Affirm" altText="Affirm icon" />`
 
 ### Country options:
 | Payment Method      |
@@ -58,7 +58,7 @@ Payment method icon component
 ## Set custom size
 ### Set with pre-configured icon sizes
 
-`<UntitledPaymentMethodIcon country="BR" altText="BR flag icon" size={FixedIconSize.XXL} />`
+`<UntitledPaymentMethodIcon paymentMethod="Affirm" altText="Affirm icon" size={FixedIconSize.XXL} />`
 
 ### Set with custom size
 `const sizeObject: ImageSizeType = {
@@ -66,4 +66,4 @@ Payment method icon component
   height: 120
 };`
 
-`<UntitledPaymentMethodIcon country="BR" altText="BR flag icon" size={sizeObject} />`
+`<UntitledPaymentMethodIcon paymentMethod="Affirm" altText="Affirm icon" size={sizeObject} />`
