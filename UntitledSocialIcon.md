@@ -44,7 +44,7 @@ Integration icon component
 ## Set custom size
 ### Set with pre-configured icon sizes
 
-`<UntitledIntegrationIcon social="youtube" altText="Youtube icon" size={FixedIconSize.XXL} />`
+`<UntitledSocialIcon social="youtube" altText="Youtube icon" size={FixedIconSize.XXL} />`
 
 ### Set with custom size
 `const sizeObject: ImageSizeType = {
