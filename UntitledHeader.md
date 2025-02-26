@@ -1,4 +1,4 @@
-Country icon component
+Header component
 
 ## Props
 
