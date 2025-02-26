@@ -8,7 +8,7 @@ Social network icon component
 | variant | "default" / "gray-default" / "gray-hover" / "white-default" / "white-hover" | The color pattern style. | default |
 | size | [ImageSizeType](https://github.com/mclaramarinho/untitled-ui-components-react/wiki/Type-Reference#imagesizetype) / undefined | The icon size values for width and/or height | - |
 | ariaHidden | boolean / undefined | Sets the aria-hidden attribute. | false |
-| altText | string | Sets the aria-label attribute. | Icon <country-name> |
+| altText | string | Sets the aria-label attribute. | - |
 
 
 ## Component usage
