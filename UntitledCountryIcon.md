@@ -254,7 +254,7 @@ Country icon component
 `<UntitledCountryIcon country="BR" altText="BR flag icon" size={FixedIconSize.XXL} />`
 
 ### Set with custom size
-`const sizeObject: FixedIconSize = {
+`const sizeObject: ImageSizeType = {
   width: 120,
   height: 120
 };`
